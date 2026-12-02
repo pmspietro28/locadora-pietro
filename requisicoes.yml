@@ -1,0 +1,379 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Scratch Pad
+meta:
+  id: wrk_scratchpad
+  created: 1764769685260
+  modified: 1764769685260
+  description: ""
+collection:
+  - name: REQUISICOES DE TESTE
+    meta:
+      id: fld_ead892504a524a1b830c0d407f0a689b
+      created: 1790123536645
+      modified: 1790123568349
+      sortKey: -1790123536845
+      description: ""
+    children:
+      - url: http://localhost:3000
+        name: TESTE API
+        meta:
+          id: req_a8eb4776f3c34427ba1742a3e89da247
+          created: 1788302389873
+          modified: 1790123546388
+          isPrivate: false
+          description: ""
+          sortKey: -1790123543826
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/test
+        name: TESTE CONEXÃO BANCO
+        meta:
+          id: req_717584c67ab74474b42afde63e303ba9
+          created: 1788303353930
+          modified: 1790123554601
+          isPrivate: false
+          description: ""
+          sortKey: -1790123543926
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/test/tables
+        name: "TESTE LISTAR AS TABELAS DO BANCO "
+        meta:
+          id: req_420b898f5bb04ee29f60ae4078676e7f
+          created: 1788908461856
+          modified: 1790123556941
+          isPrivate: false
+          description: ""
+          sortKey: -1790123544026
+        method: GET
+        headers:
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: GENEROS
+    meta:
+      id: fld_52c112888c2344e5b514d46160e4c17b
+      created: 1790123581294
+      modified: 1790123581294
+      sortKey: -1790123581294
+      description: ""
+    children:
+      - url: localhost:3000/generos
+        name: CRIA GENERO
+        meta:
+          id: req_16a293cc9e664e3391b6d4177c7b68e3
+          created: 1790123451958
+          modified: 1793141343213
+          isPrivate: false
+          description: ""
+          sortKey: -1790123585958
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Ação"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/generos
+        name: LISTA TODOS OS GENEROS
+        meta:
+          id: req_dd4b599475574be18e424473d5853f1a
+          created: 1791931749287
+          modified: 1791931828602
+          isPrivate: false
+          description: ""
+          sortKey: -1790123564992
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Ação"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: FILMES
+    meta:
+      id: fld_64fc95c34ac84992a8e734d70d363672
+      created: 1791933220198
+      modified: 1791933220198
+      sortKey: -1790123559069.5
+      description: ""
+    children:
+      - url: localhost:3000/filmes
+        name: CRIA FILME
+        meta:
+          id: req_49890ec1617f4a5f9846b18f0c4e98af
+          created: 1791933220200
+          modified: 1793142377525
+          isPrivate: false
+          description: ""
+          sortKey: -1790123585958
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"titulo": "hora do rush",
+            	"diretorId": 1,
+            	"generos": [
+            		1, 2
+            	]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/filmes
+        name: LISTA TODOS OS FILMES
+        meta:
+          id: req_a4c4960c99a54152915a2f67aa903b75
+          created: 1791933220201
+          modified: 1793142573189
+          isPrivate: false
+          description: ""
+          sortKey: -1790123564992
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Ação"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/filmes/11
+        name: LISTA  FILMES POR ID
+        meta:
+          id: req_c8a30ec6d9744e55ba9bddc60763bd62
+          created: 1793146775257
+          modified: 1793147653413
+          isPrivate: false
+          description: ""
+          sortKey: -1790123554509
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Ação"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/filmes/search
+        name: LISTA  FILMES POR FILTRO
+        meta:
+          id: req_6c376fe9dc8d476ebb82d3eb79f1c113
+          created: 1793150494581
+          modified: 1793150531853
+          isPrivate: false
+          description: ""
+          sortKey: -1790123549267.5
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Ação"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+  - name: DIRETORES
+    meta:
+      id: fld_e18c4aeb04f944b59fdfc2219fa52580
+      created: 1791939842127
+      modified: 1791939842127
+      sortKey: -1790123547957.25
+      description: ""
+    children:
+      - url: localhost:3000/filmes
+        name: CRIA DIRETOR
+        meta:
+          id: req_3eeb0a212c5e4b128dd1a891866726d7
+          created: 1791939842128
+          modified: 1791939854759
+          isPrivate: false
+          description: ""
+          sortKey: -1790123585958
+        method: POST
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"titulo": "hora do rush",
+            	"diretorId": 1,
+            	"generos": [
+            		1
+            	]
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+      - url: localhost:3000/generos
+        name: LISTA TODOS OS DIRETORES
+        meta:
+          id: req_226ea3e98d5447b78c29ce90b8c79686
+          created: 1791939842129
+          modified: 1791939863186
+          isPrivate: false
+          description: ""
+          sortKey: -1790123564992
+        method: GET
+        body:
+          mimeType: application/json
+          text: |-
+            {
+            	"nome": "Ação"
+            }
+        headers:
+          - name: Content-Type
+            value: application/json
+          - name: User-Agent
+            value: insomnia/12.1.0
+            description: ""
+            disabled: false
+        settings:
+          renderRequestBody: true
+          encodeUrl: true
+          followRedirects: global
+          cookies:
+            send: true
+            store: true
+          rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1784140879344
+    modified: 1784140879344
+environments:
+  name: Base Environment
+  meta:
+    id: env_99d30891da4bdcebc63947a8fc17f076de878684
+    created: 1784140879339
+    modified: 1784140879339
+    isPrivate: false
